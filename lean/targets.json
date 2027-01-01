@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-125223-6BF2-FerudunGreedyColoringFiniteFirstSquareRecords",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "25c9356435bbf2d467a8e2ee4684d577e938054c93530929a87245239b2d9489",
+      "source": {
+        "revision": "e3c44f53414eca3545659ad2cce1464edc8de007",
+        "path": "README.md",
+        "sha256": "259a4717d60a86f72c5db698543bfe3ed20582c4603c59c76b5df6e9aa1ffb0b",
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "OEIS A401737, revision four, lines 2 to 10 and 11 to 18, record positions, finite checks, example and rule",
+        "prior_credit": "Alper Ferudun supplied the original assertions and program. The preceding public edition preserved the two conjectures. The later calculation and its verification scope are credited in the chapter."
+      },
+      "reading": {
+        "en": {
+          "statement": "For the greedy square coloring, verify the 34 printed first diagonal indices, for colors zero through 33. At each printed index, its diagonal cell is the only cell of that color in the whole square with that radius. Also verify the exclusion of color 34 through diagonal index 32769 and the seven initial diagonal values. The radius is the maximal coordinate in the inclusive square. In order of color, the expected indices are 0, 1, 3, 6, 12, 22, 28, 47, 102, 118, 239, 455, 742, 983, 1263, 1779, 2398, 2866, 3501, 4088, 5335, 6010, 7071, 9035, 10183, 11609, 13204, 15026, 17919, 19409, 22102, 24297, 27410, 30279. The expected initial values are $0,1,1,2,1,2,3$.",
+          "title": "Finite first-square records in Ferudun’s greedy coloring",
+          "value": "Verifies the full historical finite claims, including every off-diagonal cell in the listed first squares."
+        },
+        "zh": {
+          "statement": "对贪心正方形配色，验证原文列出的颜色 0 至 33 的 34 个对角线首现下标。对每个所列下标，在该半径的整个方块中，只有对应的对角格具有该颜色。另验证对角下标至 32769（含）均无颜色 34，以及最初七个对角线值。 方块包含边界，其半径为最大坐标。按颜色顺序，预期下标为 0、1、3、6、12、22、28、47、102、118、239、455、742、983、1263、1779、2398、2866、3501、4088、5335、6010、7071、9035、10183、11609、13204、15026、17919、19409、22102、24297、27410、30279。起始值为 $0,1,1,2,1,2,3$。",
+          "title": "Ferudun 贪心配色的有限首现方格",
+          "value": "核实原条目完整有限断言，包括各列出首现方格内的所有非对角格。"
+        }
+      }
+    }
+  }
 }
