@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "25c9356435bbf2d467a8e2ee4684d577e938054c93530929a87245239b2d9489",
-      "source": {
-        "revision": "e3c44f53414eca3545659ad2cce1464edc8de007",
-        "path": "README.md",
-        "sha256": "259a4717d60a86f72c5db698543bfe3ed20582c4603c59c76b5df6e9aa1ffb0b",
-        "authors": [
-          "Alper Ferudun"
-        ],
-        "locator": "OEIS A401737, revision four, lines 2 to 10 and 11 to 18, record positions, finite checks, example and rule",
-        "prior_credit": "Alper Ferudun supplied the original assertions and program. The preceding public edition preserved the two conjectures. The later calculation and its verification scope are credited in the chapter."
-      },
       "reading": {
         "en": {
           "statement": "For the greedy square coloring, verify the 34 printed first diagonal indices, for colors zero through 33. At each printed index, its diagonal cell is the only cell of that color in the whole square with that radius. Also verify the exclusion of color 34 through diagonal index 32769 and the seven initial diagonal values. The radius is the maximal coordinate in the inclusive square. In order of color, the expected indices are 0, 1, 3, 6, 12, 22, 28, 47, 102, 118, 239, 455, 742, 983, 1263, 1779, 2398, 2866, 3501, 4088, 5335, 6010, 7071, 9035, 10183, 11609, 13204, 15026, 17919, 19409, 22102, 24297, 27410, 30279. The expected initial values are $0,1,1,2,1,2,3$.",
@@ -35,7 +23,43 @@
           "title": "Ferudun 贪心配色的有限首现方格",
           "value": "核实原条目完整有限断言，包括各列出首现方格内的所有非对角格。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Offset zero is included, the diagonal cutoff is inclusive, and the square of radius zero contains only the origin.",
+        "correspondence": {
+          "conclusion": "Verifies the full historical finite claims, including every off-diagonal cell in the listed first squares.",
+          "correspondence": "The Lean indices, inclusive square bounds and least diagonal position match the original entry.",
+          "definitions": "The exclusions test all three predecessor corners of every allowed positive side.",
+          "hypotheses": "At each cell take the least unused color under the greedy rule.",
+          "reviewer": "site-review-WfVEIMK59wq9MPS0iggLE4tBaBt4inZ9K39qrb64HAQ",
+          "scope": "The thirty-four first squares, the entire named diagonal prefix and the seven worked values.",
+          "source_statement": "Finite first-square records in Ferudun’s greedy coloring"
+        },
+        "dependencies": "The finite exclusions use the greedy recurrence. Long diagonal checks alone do not prove first-square uniqueness.",
+        "domains": "Natural coordinates and colors, with the source offset zero.",
+        "evidence": {
+          "audit_sha256": "a362e5cbaee6d4cd9afb57cc51867bdc00b0ecaee23e24c1475e52b42cca8149",
+          "owner_pull_request": 1,
+          "proposal_sha256": "528b391b5c06581bc4a7695255d32bffaaba4c79be69078d5d06926cd22a0428"
+        },
+        "nonvacuity": "A greedy array exists by recursion since all three predecessor corners have smaller coordinate sum.",
+        "preparer": "site-publication-e3c44f53414eca3545659ad2cce1464edc8de007",
+        "reviewer": "site-review-WfVEIMK59wq9MPS0iggLE4tBaBt4inZ9K39qrb64HAQ",
+        "source_sha256": "259a4717d60a86f72c5db698543bfe3ed20582c4603c59c76b5df6e9aa1ffb0b",
+        "target_digest": "25c9356435bbf2d467a8e2ee4684d577e938054c93530929a87245239b2d9489"
+      },
+      "source": {
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "OEIS A401737, revision four, lines 2 to 10 and 11 to 18, record positions, finite checks, example and rule",
+        "path": "README.md",
+        "prior_credit": "Alper Ferudun supplied the original assertions and program. The preceding public edition preserved the two conjectures. The later calculation and its verification scope are credited in the chapter.",
+        "revision": "e3c44f53414eca3545659ad2cce1464edc8de007",
+        "sha256": "259a4717d60a86f72c5db698543bfe3ed20582c4603c59c76b5df6e9aa1ffb0b"
+      },
+      "state": "ready",
+      "target_digest": "25c9356435bbf2d467a8e2ee4684d577e938054c93530929a87245239b2d9489"
     }
   }
 }
