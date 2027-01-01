@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first color occurs at the singleton origin. The last printed first index is 30279.",
+      "clause": "listed-records",
+      "conclusion": "First diagonal occurrence at the listed index and no earlier diagonal occurrence of that shade.",
+      "definitions": "The excluded colors are exactly those shared by the three earlier corners of a positive-side axis-aligned square. Each cell takes the least permitted shade.",
+      "dependencies": "The independently computed diagonal prefix agrees through color nineteen. The later checked diagonal includes all printed positions.",
+      "hypotheses": "The array is defined on pairs of nonnegative integers and satisfies the least permitted shade condition at all cells.",
+      "nonvacuity": "The greedy recursion gives a unique array, and the claim concerns its finite initial positions.",
+      "quantifiers": "Each shade indexed by the finite list of thirty-four published first positions.",
+      "scope_and_credit": "Alper Ferudun states the original two conjectures and compiled the finite table. The later computations and proved reductions are credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At radius zero the singleton square contains only zero. At radius 4088 the replay checked unique corner color nineteen.",
+      "clause": "first-squares",
+      "conclusion": "All smaller squares omit the listed shade, and in the first square only the diagonal corner has it.",
+      "definitions": "The excluded colors are exactly those shared by the three earlier corners of a positive-side axis-aligned square. Each cell takes the least permitted shade.",
+      "dependencies": "The original reports tests through color thirty-three with one original computation for the last six. This review reproduced the complete first squares only through nineteen.",
+      "hypotheses": "The array is defined on pairs of nonnegative integers and satisfies the least permitted shade condition at all cells.",
+      "nonvacuity": "The square with the specified first diagonal index always contains the shade at its diagonal corner.",
+      "quantifiers": "Each listed shade and every nonnegative pair of coordinates inside the corresponding first square.",
+      "scope_and_credit": "Alper Ferudun states the original two conjectures and compiled the finite table. The later computations and proved reductions are credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The upper endpoint is included. The later table gives the first index 34783, above the requested cutoff.",
+      "clause": "cutoff",
+      "conclusion": "Color thirty-four is absent from the entire specified diagonal prefix.",
+      "definitions": "The excluded colors are exactly those shared by the three earlier corners of a positive-side axis-aligned square. Each cell takes the least permitted shade.",
+      "dependencies": "The pinned later checker recomputes every diagonal mex from the generated board and samples its large off-diagonal portion.",
+      "hypotheses": "The array is defined on pairs of nonnegative integers and satisfies the least permitted shade condition at all cells.",
+      "nonvacuity": "The origin and the full finite prefix lie in the well-founded recursion, so the entire stated range is meaningful.",
+      "quantifiers": "All diagonal indices from zero through the specified cutoff of 32769 inclusive.",
+      "scope_and_credit": "Alper Ferudun states the original two conjectures and compiled the finite table. The later computations and proved reductions are credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The origin has no preceding squares and has color zero. The seventh entry is the first occurrence of color three.",
+      "clause": "initial-values",
+      "conclusion": "The diagonal shade at each finite index agrees with the corresponding published initial value.",
+      "definitions": "The excluded colors are exactly those shared by the three earlier corners of a positive-side axis-aligned square. Each cell takes the least permitted shade.",
+      "dependencies": "The independent seven-by-seven scalar board and both original programs produced the same diagonal prefix.",
+      "hypotheses": "The array is defined on pairs of nonnegative integers and satisfies the least permitted shade condition at all cells.",
+      "nonvacuity": "The greedy array has an entry at all seven listed positions, and the direct replay evaluated every one.",
+      "quantifiers": "Each finite index in the list that describes the first seven diagonal entries.",
+      "scope_and_credit": "Alper Ferudun states the original two conjectures and compiled the finite table. The later computations and proved reductions are credited separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "528b391b5c06581bc4a7695255d32bffaaba4c79be69078d5d06926cd22a0428",
+  "repository": "lean4human/L4H-20270101-125223-6BF2-FerudunGreedyColoringFiniteFirstSquareRecords",
+  "reviewer_operation": "site-review-WfVEIMK59wq9MPS0iggLE4tBaBt4inZ9K39qrb64HAQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Lean target combines the thirty-four printed first positions, first-square corner uniqueness, seven initial colors and the inclusive cutoff. The independent full-square replay reached 4096 and checked colors zero through nineteen. The later pinned table matches all thirty-four listed diagonal positions and places color thirty-four at 34783. Its separate checker samples off-diagonal cells beyond the fully replayed small square. The Lean source keeps the nonnegative coordinate domain, the complete greedy rule and the stated extent of the finite evidence or universal claim.",
+  "source_digest": "259a4717d60a86f72c5db698543bfe3ed20582c4603c59c76b5df6e9aa1ffb0b",
+  "target_id": "proposition"
+}
